@@ -1,7 +1,7 @@
 [project]
 name = "expense-tracker-mcp-server"
 version = "0.1.0"
-description = "Add your description here"
+description = "Async FastMCP server for personal expense and credit tracking over SSE with Turso/LibSQL and SQLite persistence."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
